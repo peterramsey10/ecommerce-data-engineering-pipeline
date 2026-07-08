@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.env
+*.log
+.idea/
+.vscode/
+*.bak
+*.tmp
+.DS_Store
+dashboard/*.pbix
